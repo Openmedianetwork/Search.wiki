@@ -1,5 +1,8 @@
 Welcome to the Search- wiki!
 
+Its live http://openworlds.info (on a small server so might be some timeout issues) slow rollout.
+
+
 Thinking of using this project https://github.com/asciimoo/searx to setup a http://openworlds.info search engine.
 
 As a openweb project run by its users, based on the #4opens 
