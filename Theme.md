@@ -1,10 +1,10 @@
+https://github.com/asciimoo/searx/tree/master/searx/templates
 
-
-Modify Themes Oscar
+Modify Themes/tempates Oscar
 
 Default search language UK English
 
-Could turn on auto complete? This slows down and maybe a privacy issue?
+Could turn on auto complete? This slows down? maybe a privacy issue?
 
 Change the default search engines
 
@@ -18,6 +18,8 @@ Plug-ins
 Maybe turn on “Avoid pay walls by redirecting to open-access versions of publications when available” needs testing
 
 **Look and feel**
+
+light and basic - a copy of https://www.google.co.uk would be fine.
 
 * Turn the bar at the top light Gray
 * The cauldron image needs to be smaller
@@ -37,6 +39,6 @@ http://springofcode.org
 
 We need to think of some way of linking these
 
-Maybe the image that google uses on search the 9 dot icon in the top bar with a pop over window listing icons/the projects.
+Maybe the image that Google uses on search the 9 dot icon in the top bar with a pop over window listing icons/the projects.
 
 We can reuse this on all the projects.
